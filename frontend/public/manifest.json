@@ -1,0 +1,44 @@
+{
+  "name": "JanSetu — जनसेतु",
+  "short_name": "JanSetu",
+  "description": "India's civic intelligence platform — file complaints, find schemes, track MLAs, generate RTIs",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#1B2A6B",
+  "background_color": "#F7F9FC",
+  "categories": ["government", "utilities", "social"],
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "File Complaint",
+      "short_name": "Complaint",
+      "description": "File a new civic complaint",
+      "url": "/complaints/new",
+      "icons": [{ "src": "/pwa-192x192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Find Schemes",
+      "short_name": "Schemes",
+      "description": "Find welfare schemes you're eligible for",
+      "url": "/schemes",
+      "icons": [{ "src": "/pwa-192x192.png", "sizes": "192x192" }]
+    }
+  ],
+  "screenshots": []
+}
